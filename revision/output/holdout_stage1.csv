@@ -1,0 +1,4 @@
+model,logloss,brier,bal_acc,macro_f1
+Prior,1.861,0.832,0.143,0.071
+Metadata,1.498,0.697,0.324,0.265
+Frozen model (metadata + outside evidence),1.428,0.63,0.545,0.55

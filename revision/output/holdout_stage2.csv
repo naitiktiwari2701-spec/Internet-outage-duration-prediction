@@ -1,0 +1,5 @@
+model,logMAE,within2x,brier_2h,brier_6h,brier_12h,brier_24h
+Pooled (no information),1.257,0.323,0.216,0.255,0.212,0.148
+Mixture: metadata-only causes,1.278,0.347,0.21,0.268,0.209,0.143
+Frozen model: outside evidence + exam-aware gov durations,1.31,0.271,0.209,0.265,0.219,0.157
+"Original paper model (OLS, true cause)",1.216,0.349,0.2,0.243,0.209,0.137

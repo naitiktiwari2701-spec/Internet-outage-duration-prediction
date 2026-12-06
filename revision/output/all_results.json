@@ -1,0 +1,555 @@
+{
+ "s1": {
+  "Prior (cause frequencies)": {
+   "logloss": 1.917,
+   "brier": 0.854,
+   "bal_acc": 0.115,
+   "macro_f1": 0.033,
+   "logloss_sd": 0.074
+  },
+  "Metadata": {
+   "logloss": 1.674,
+   "brier": 0.771,
+   "bal_acc": 0.272,
+   "macro_f1": 0.223,
+   "logloss_sd": 0.169
+  },
+  "Metadata + earthquakes": {
+   "logloss": 1.673,
+   "brier": 0.769,
+   "bal_acc": 0.274,
+   "macro_f1": 0.231,
+   "logloss_sd": 0.186
+  },
+  "Metadata + conflict/protest": {
+   "logloss": 1.71,
+   "brier": 0.789,
+   "bal_acc": 0.257,
+   "macro_f1": 0.24,
+   "logloss_sd": 0.111
+  },
+  "Metadata + disaster alerts": {
+   "logloss": 1.607,
+   "brier": 0.75,
+   "bal_acc": 0.306,
+   "macro_f1": 0.27,
+   "logloss_sd": 0.19
+  },
+  "Metadata + earthquakes + disaster alerts": {
+   "logloss": 1.613,
+   "brier": 0.748,
+   "bal_acc": 0.318,
+   "macro_f1": 0.282,
+   "logloss_sd": 0.199
+  },
+  "Metadata + exam calendar": {
+   "logloss": 1.488,
+   "brier": 0.674,
+   "bal_acc": 0.297,
+   "macro_f1": 0.252,
+   "logloss_sd": 0.427
+  },
+  "Metadata + all four": {
+   "logloss": 1.467,
+   "brier": 0.672,
+   "bal_acc": 0.364,
+   "macro_f1": 0.327,
+   "logloss_sd": 0.273
+  },
+  "Metadata + exam + disaster + quakes": {
+   "logloss": 1.452,
+   "brier": 0.66,
+   "bal_acc": 0.332,
+   "macro_f1": 0.293,
+   "logloss_sd": 0.42
+  }
+ },
+ "h1": {
+  "Prior": {
+   "logloss": 1.861,
+   "brier": 0.832,
+   "bal_acc": 0.143,
+   "macro_f1": 0.071
+  },
+  "Metadata": {
+   "logloss": 1.498,
+   "brier": 0.697,
+   "bal_acc": 0.324,
+   "macro_f1": 0.265
+  },
+  "Frozen model (metadata + outside evidence)": {
+   "logloss": 1.428,
+   "brier": 0.63,
+   "bal_acc": 0.545,
+   "macro_f1": 0.55
+  }
+ },
+ "s2": {
+  "Pooled (no information)": {
+   "logMAE": 1.358,
+   "within2x": 0.334,
+   "brier_2h": 0.195,
+   "brier_6h": 0.265,
+   "brier_12h": 0.216,
+   "brier_24h": 0.166,
+   "logMAE_sd": 0.124
+  },
+  "Mixture: metadata-only causes": {
+   "logMAE": 1.341,
+   "within2x": 0.311,
+   "brier_2h": 0.19,
+   "brier_6h": 0.26,
+   "brier_12h": 0.212,
+   "brier_24h": 0.161,
+   "logMAE_sd": 0.122
+  },
+  "Mixture: metadata + outside evidence": {
+   "logMAE": 1.392,
+   "within2x": 0.267,
+   "brier_2h": 0.197,
+   "brier_6h": 0.273,
+   "brier_12h": 0.223,
+   "brier_24h": 0.169,
+   "logMAE_sd": 0.137
+  },
+  "Mixture: outside evidence + exam-aware gov durations": {
+   "logMAE": 1.247,
+   "within2x": 0.376,
+   "brier_2h": 0.201,
+   "brier_6h": 0.22,
+   "brier_12h": 0.193,
+   "brier_24h": 0.152,
+   "logMAE_sd": 0.22
+  },
+  "Direct OLS: metadata + outside evidence (no cause step)": {
+   "logMAE": 1.387,
+   "within2x": 0.345,
+   "brier_2h": 0.196,
+   "brier_6h": 0.265,
+   "brier_12h": 0.23,
+   "brier_24h": 0.174,
+   "logMAE_sd": 0.115
+  },
+  "Oracle: true cause known (not usable at detection)": {
+   "logMAE": 1.35,
+   "within2x": 0.308,
+   "brier_2h": 0.203,
+   "brier_6h": 0.281,
+   "brier_12h": 0.216,
+   "brier_24h": 0.155,
+   "logMAE_sd": 0.188
+  },
+  "Original paper model (OLS, true cause)": {
+   "logMAE": 1.326,
+   "within2x": 0.292,
+   "brier_2h": 0.195,
+   "brier_6h": 0.267,
+   "brier_12h": 0.211,
+   "brier_24h": 0.145,
+   "logMAE_sd": 0.16
+  }
+ },
+ "h2": {
+  "Pooled (no information)": {
+   "logMAE": 1.257,
+   "within2x": 0.323,
+   "brier_2h": 0.216,
+   "brier_6h": 0.255,
+   "brier_12h": 0.212,
+   "brier_24h": 0.148
+  },
+  "Mixture: metadata-only causes": {
+   "logMAE": 1.278,
+   "within2x": 0.347,
+   "brier_2h": 0.21,
+   "brier_6h": 0.268,
+   "brier_12h": 0.209,
+   "brier_24h": 0.143
+  },
+  "Frozen model: outside evidence + exam-aware gov durations": {
+   "logMAE": 1.31,
+   "within2x": 0.271,
+   "brier_2h": 0.209,
+   "brier_6h": 0.265,
+   "brier_12h": 0.219,
+   "brier_24h": 0.157
+  },
+  "Original paper model (OLS, true cause)": {
+   "logMAE": 1.216,
+   "within2x": 0.349,
+   "brier_2h": 0.2,
+   "brier_6h": 0.243,
+   "brier_12h": 0.209,
+   "brier_24h": 0.137
+  }
+ },
+ "ex": {
+  "ablation": {
+   "Final model": {
+    "logloss": 1.452,
+    "brier": 0.66,
+    "bal_acc": 0.332,
+    "macro_f1": 0.293,
+    "logloss_sd": 0.42
+   },
+   "Without exam calendar": {
+    "logloss": 1.613,
+    "brier": 0.748,
+    "bal_acc": 0.318,
+    "macro_f1": 0.282,
+    "logloss_sd": 0.199
+   },
+   "Without disaster alerts": {
+    "logloss": 1.493,
+    "brier": 0.674,
+    "bal_acc": 0.297,
+    "macro_f1": 0.256,
+    "logloss_sd": 0.433
+   },
+   "Without earthquakes": {
+    "logloss": 1.445,
+    "brier": 0.661,
+    "bal_acc": 0.322,
+    "macro_f1": 0.283,
+    "logloss_sd": 0.416
+   },
+   "Without timing and scope (evidence only)": {
+    "logloss": 1.568,
+    "brier": 0.7,
+    "bal_acc": 0.276,
+    "macro_f1": 0.24,
+    "logloss_sd": 0.446
+   }
+  },
+  "cv_recall": {
+   "Metadata": {
+    "CABLE_CUT": 0.157,
+    "GOVERNMENT_DIRECTED": 0.35,
+    "MILITARY_ACTION": 0.0,
+    "OTHER_UNKNOWN": 0.443,
+    "POWER_OUTAGE": 0.544,
+    "TECHNICAL": 0.237,
+    "WEATHER_NATURAL": 0.14
+   },
+   "Final": {
+    "CABLE_CUT": 0.263,
+    "GOVERNMENT_DIRECTED": 0.435,
+    "MILITARY_ACTION": 0.0,
+    "OTHER_UNKNOWN": 0.325,
+    "POWER_OUTAGE": 0.524,
+    "TECHNICAL": 0.257,
+    "WEATHER_NATURAL": 0.549
+   }
+  },
+  "accuracy_coverage": [
+   {
+    "target_coverage": 1.0,
+    "coverage": 1.0,
+    "accuracy": 0.366
+   },
+   {
+    "target_coverage": 0.8,
+    "coverage": 0.747,
+    "accuracy": 0.402
+   },
+   {
+    "target_coverage": 0.6,
+    "coverage": 0.499,
+    "accuracy": 0.449
+   },
+   {
+    "target_coverage": 0.4,
+    "coverage": 0.235,
+    "accuracy": 0.546
+   },
+   {
+    "target_coverage": 0.2,
+    "coverage": 0.051,
+    "accuracy": 0.846
+   }
+  ],
+  "evidence_by_cause": [
+   {
+    "y": "CABLE_CUT",
+    "n": 107,
+    "exam_window": 0.0,
+    "gd_or": 0.075,
+    "gd_tcfl": 0.103,
+    "eq72_m6": 0.0
+   },
+   {
+    "y": "GOVERNMENT_DIRECTED",
+    "n": 424,
+    "exam_window": 0.557,
+    "gd_or": 0.017,
+    "gd_tcfl": 0.017,
+    "eq72_m6": 0.0
+   },
+   {
+    "y": "MILITARY_ACTION",
+    "n": 25,
+    "exam_window": 0.0,
+    "gd_or": 0.08,
+    "gd_tcfl": 0.0,
+    "eq72_m6": 0.0
+   },
+   {
+    "y": "OTHER_UNKNOWN",
+    "n": 85,
+    "exam_window": 0.0,
+    "gd_or": 0.129,
+    "gd_tcfl": 0.271,
+    "eq72_m6": 0.0
+   },
+   {
+    "y": "POWER_OUTAGE",
+    "n": 107,
+    "exam_window": 0.0,
+    "gd_or": 0.178,
+    "gd_tcfl": 0.112,
+    "eq72_m6": 0.0
+   },
+   {
+    "y": "TECHNICAL",
+    "n": 71,
+    "exam_window": 0.028,
+    "gd_or": 0.042,
+    "gd_tcfl": 0.239,
+    "eq72_m6": 0.014
+   },
+   {
+    "y": "WEATHER_NATURAL",
+    "n": 43,
+    "exam_window": 0.0,
+    "gd_or": 0.558,
+    "gd_tcfl": 0.558,
+    "eq72_m6": 0.093
+   }
+  ],
+  "gov_in_exam": 236,
+  "nongov_in_exam": 2,
+  "median_hours": {
+   "CABLE_CUT": 8.0,
+   "GOVERNMENT_DIRECTED": 7.75,
+   "MILITARY_ACTION": 18.75,
+   "OTHER_UNKNOWN": 3.25,
+   "POWER_OUTAGE": 8.26,
+   "TECHNICAL": 4.25,
+   "WEATHER_NATURAL": 90.5
+  },
+  "gov_median_in_exam": 3.0,
+  "gov_median_out_exam": 18.75,
+  "n_records": 862,
+  "n_countries": 138,
+  "n_episodes": 487,
+  "class_counts": {
+   "GOVERNMENT_DIRECTED": 424,
+   "CABLE_CUT": 107,
+   "POWER_OUTAGE": 107,
+   "OTHER_UNKNOWN": 85,
+   "TECHNICAL": 71,
+   "WEATHER_NATURAL": 43,
+   "MILITARY_ACTION": 25
+  },
+  "date_range": [
+   "2022-01-05T01:00:00Z",
+   "2026-08-31T03:30:00Z"
+  ]
+ },
+ "exh": {
+  "holdout_recall": {
+   "Metadata": {
+    "CABLE_CUT": 0.0,
+    "GOVERNMENT_DIRECTED": 0.667,
+    "MILITARY_ACTION": 0.0,
+    "OTHER_UNKNOWN": 0.812,
+    "POWER_OUTAGE": 0.643,
+    "TECHNICAL": 0.143,
+    "WEATHER_NATURAL": 0.0
+   },
+   "Final": {
+    "CABLE_CUT": 0.2,
+    "GOVERNMENT_DIRECTED": 0.667,
+    "MILITARY_ACTION": 0.333,
+    "OTHER_UNKNOWN": 0.688,
+    "POWER_OUTAGE": 0.929,
+    "TECHNICAL": 0.0,
+    "WEATHER_NATURAL": 1.0
+   }
+  },
+  "ll_frozen_minus_metadata": [
+   -0.067,
+   -0.29,
+   0.151
+  ],
+  "ll_frozen_minus_prior": [
+   -0.43,
+   -0.713,
+   -0.128
+  ],
+  "n_holdout": 60,
+  "n_holdout_episodes": 42,
+  "holdout_counts": {
+   "GOVERNMENT_DIRECTED": 15,
+   "POWER_OUTAGE": 14,
+   "OTHER_UNKNOWN": 9,
+   "MILITARY_ACTION": 8,
+   "TECHNICAL": 7,
+   "CABLE_CUT": 5,
+   "WEATHER_NATURAL": 2
+  },
+  "holdout_exam_window": 8,
+  "holdout_exam_cov": 15,
+  "holdout_countries": 31,
+  "holdout_new_countries": 3
+ },
+ "se": {
+  "window_sensitivity": {
+   "24 h": {
+    "logloss": 1.436,
+    "brier": 0.655,
+    "bal_acc": 0.329,
+    "macro_f1": 0.289,
+    "weather_gd_or_share": 0.558,
+    "gov_gd_or_share": 0.017
+   },
+   "72 h": {
+    "logloss": 1.452,
+    "brier": 0.66,
+    "bal_acc": 0.332,
+    "macro_f1": 0.293,
+    "weather_gd_or_share": 0.558,
+    "gov_gd_or_share": 0.017
+   },
+   "168 h": {
+    "logloss": 1.459,
+    "brier": 0.664,
+    "bal_acc": 0.325,
+    "macro_f1": 0.287,
+    "weather_gd_or_share": 0.558,
+    "gov_gd_or_share": 0.024
+   }
+  },
+  "temporal": {
+   "n_train": 609,
+   "n_test": 253,
+   "Prior": {
+    "logloss": 1.894,
+    "brier": 0.849,
+    "bal_acc": 0.143,
+    "macro_f1": 0.036
+   },
+   "Metadata": {
+    "logloss": 1.657,
+    "brier": 0.767,
+    "bal_acc": 0.254,
+    "macro_f1": 0.235
+   },
+   "Final": {
+    "logloss": 1.589,
+    "brier": 0.735,
+    "bal_acc": 0.349,
+    "macro_f1": 0.338
+   },
+   "stage2": {
+    "Pooled": {
+     "logMAE": 1.272,
+     "within2x": 0.344,
+     "brier_2h": 0.191,
+     "brier_6h": 0.255,
+     "brier_12h": 0.217,
+     "brier_24h": 0.165
+    },
+    "Metadata mixture": {
+     "logMAE": 1.238,
+     "within2x": 0.366,
+     "brier_2h": 0.186,
+     "brier_6h": 0.243,
+     "brier_12h": 0.203,
+     "brier_24h": 0.155
+    },
+    "Final exam-aware mixture": {
+     "logMAE": 1.249,
+     "within2x": 0.353,
+     "brier_2h": 0.186,
+     "brier_6h": 0.231,
+     "brier_12h": 0.205,
+     "brier_24h": 0.158
+    },
+    "Original OLS (true cause)": {
+     "logMAE": 1.151,
+     "within2x": 0.329,
+     "brier_2h": 0.164,
+     "brier_6h": 0.229,
+     "brier_12h": 0.196,
+     "brier_24h": 0.141
+    }
+   }
+  }
+ },
+ "cm": {
+  "CABLE_CUT": {
+   "CABLE_CUT": 27.0,
+   "GOVERNMENT_DIRECTED": 6.0,
+   "MILITARY_ACTION": 0.0,
+   "OTHER_UNKNOWN": 18.0,
+   "POWER_OUTAGE": 36.0,
+   "TECHNICAL": 11.0,
+   "WEATHER_NATURAL": 2.0
+  },
+  "GOVERNMENT_DIRECTED": {
+   "CABLE_CUT": 16.0,
+   "GOVERNMENT_DIRECTED": 42.0,
+   "MILITARY_ACTION": 0.0,
+   "OTHER_UNKNOWN": 9.0,
+   "POWER_OUTAGE": 25.0,
+   "TECHNICAL": 6.0,
+   "WEATHER_NATURAL": 2.0
+  },
+  "MILITARY_ACTION": {
+   "CABLE_CUT": 27.0,
+   "GOVERNMENT_DIRECTED": 24.0,
+   "MILITARY_ACTION": 0.0,
+   "OTHER_UNKNOWN": 5.0,
+   "POWER_OUTAGE": 33.0,
+   "TECHNICAL": 6.0,
+   "WEATHER_NATURAL": 5.0
+  },
+  "OTHER_UNKNOWN": {
+   "CABLE_CUT": 25.0,
+   "GOVERNMENT_DIRECTED": 4.0,
+   "MILITARY_ACTION": 0.0,
+   "OTHER_UNKNOWN": 31.0,
+   "POWER_OUTAGE": 10.0,
+   "TECHNICAL": 23.0,
+   "WEATHER_NATURAL": 7.0
+  },
+  "POWER_OUTAGE": {
+   "CABLE_CUT": 28.0,
+   "GOVERNMENT_DIRECTED": 2.0,
+   "MILITARY_ACTION": 0.0,
+   "OTHER_UNKNOWN": 6.0,
+   "POWER_OUTAGE": 54.0,
+   "TECHNICAL": 2.0,
+   "WEATHER_NATURAL": 8.0
+  },
+  "TECHNICAL": {
+   "CABLE_CUT": 26.0,
+   "GOVERNMENT_DIRECTED": 3.0,
+   "MILITARY_ACTION": 0.0,
+   "OTHER_UNKNOWN": 34.0,
+   "POWER_OUTAGE": 12.0,
+   "TECHNICAL": 22.0,
+   "WEATHER_NATURAL": 3.0
+  },
+  "WEATHER_NATURAL": {
+   "CABLE_CUT": 2.0,
+   "GOVERNMENT_DIRECTED": 5.0,
+   "MILITARY_ACTION": 0.0,
+   "OTHER_UNKNOWN": 1.0,
+   "POWER_OUTAGE": 25.0,
+   "TECHNICAL": 10.0,
+   "WEATHER_NATURAL": 57.0
+  }
+ }
+}

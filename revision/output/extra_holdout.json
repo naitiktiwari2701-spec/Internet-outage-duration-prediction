@@ -1,0 +1,47 @@
+{
+ "holdout_recall": {
+  "Metadata": {
+   "CABLE_CUT": 0.0,
+   "GOVERNMENT_DIRECTED": 0.667,
+   "MILITARY_ACTION": 0.0,
+   "OTHER_UNKNOWN": 0.812,
+   "POWER_OUTAGE": 0.643,
+   "TECHNICAL": 0.143,
+   "WEATHER_NATURAL": 0.0
+  },
+  "Final": {
+   "CABLE_CUT": 0.2,
+   "GOVERNMENT_DIRECTED": 0.667,
+   "MILITARY_ACTION": 0.333,
+   "OTHER_UNKNOWN": 0.688,
+   "POWER_OUTAGE": 0.929,
+   "TECHNICAL": 0.0,
+   "WEATHER_NATURAL": 1.0
+  }
+ },
+ "ll_frozen_minus_metadata": [
+  -0.067,
+  -0.29,
+  0.151
+ ],
+ "ll_frozen_minus_prior": [
+  -0.43,
+  -0.713,
+  -0.128
+ ],
+ "n_holdout": 60,
+ "n_holdout_episodes": 42,
+ "holdout_counts": {
+  "GOVERNMENT_DIRECTED": 15,
+  "POWER_OUTAGE": 14,
+  "OTHER_UNKNOWN": 9,
+  "MILITARY_ACTION": 8,
+  "TECHNICAL": 7,
+  "CABLE_CUT": 5,
+  "WEATHER_NATURAL": 2
+ },
+ "holdout_exam_window": 8,
+ "holdout_exam_cov": 15,
+ "holdout_countries": 31,
+ "holdout_new_countries": 3
+}

@@ -1,0 +1,45 @@
+country,year,exam,start_date,end_date,announced_date,status,source_url,notes
+DZ,2022,BEM,2022-06-06,2022-06-08,,done,https://www.algerie360.com/bac-et-bem-le-ministere-revele-les-dates/,
+DZ,2022,BAC,2022-06-12,2022-06-16,,done,https://www.algerie360.com/bac-et-bem-le-ministere-revele-les-dates/,
+DZ,2023,BEM,2023-06-05,2023-06-07,2023-03-13,done,https://algerie-eco.com/?p=167452,
+DZ,2023,BAC,2023-06-11,2023-06-15,2023-03-13,done,https://algerie-eco.com/?p=167452,
+DZ,2024,BEM,2024-06-03,2024-06-05,2024-03-12,done,https://www.algerie360.com/bem-et-bac-2024-dimportantes-consignes-a-lintention-des-candidats/,
+DZ,2024,BAC,2024-06-09,2024-06-13,2024-03-12,done,https://www.algerie360.com/bem-et-bac-2024-dimportantes-consignes-a-lintention-des-candidats/,
+DZ,2025,BEM,2025-06-01,2025-06-03,2025-03-04,done,https://observalgerie.com/2025/03/04/societe/baccalaureat-bem-en-algerie-les-dates-des-examens-de-fin-dannee-devoilees/,
+DZ,2025,BAC,2025-06-15,2025-06-19,2025-03-04,done,https://www.algerie360.com/bac-et-bem-2025-algerie-le-ministere-de-leducation-fixe-les-dates/,
+DZ,2026,BEM,2026-05-19,2026-05-21,2026-03-17,done,https://algerie-eco.com/?p=237241,
+DZ,2026,BAC,2026-06-07,2026-06-11,2026-03-17,done,https://algerie-eco.com/?p=237241,one outlet (TSA) printed 5-11 June; ministry text via APS says 7-11
+IQ,2022,6th preparatory (round 1),2022-05-29,2022-06-16,,done,https://smex.org/?p=27572,
+IQ,2023,3rd intermediate (round 1),2023-06-01,2023-06-17,,done,https://pulse.internetsociety.org/blog/iraq-exam-season-2023-internet-shutdowns,end date approximate (last shutdown in series 17 June)
+IQ,2023,6th preparatory (round 1),2023-06-21,2023-07-15,,done,https://pulse.internetsociety.org/en/shutdowns/internet-suspended-in-iraq-21-june-2023/,schedule posted by Ministry of Education on Facebook
+IQ,2023,3rd intermediate (round 2),2023-08-21,2023-08-28,,done,https://pulse.internetsociety.org/en/shutdowns/grade-9-exams-in-iraq-day-7/,exam timetable reproduced by Pulse
+IQ,2023,middle/secondary (round 2),2023-09-17,2023-09-30,,done,https://pulse.internetsociety.org/en/shutdowns/middle-school-exam-internet-shutdown-iraq-day-5,end = last listed exam day
+IQ,2024,3rd intermediate (round 1),2024-05-20,2024-06-05,2024-05-19,done,https://pulse.internetsociety.org/en/shutdowns/internet-suspended-in-iraq-5-june-2024/,start date approximate (announcement 19 May)
+IQ,2024,6th preparatory (round 1),2024-06-08,2024-07-03,2024-06-07,done,https://shafaq.com/en/Iraq/Iraq-to-cut-internet-service-during-sixth-preparatory-grade-exams,start = day after Friday 7 June announcement (approximate); end per Pulse schedule
+IQ,2024,round 2,2024-08-29,2024-09-15,2024-08-28,done,https://pulse.internetsociety.org/en/shutdowns/internet-suspended-in-iraq-31-august-2024/,
+IQ,2025,3rd intermediate (round 1),2025-05-20,2025-06-04,2025-05-19,done,https://pulse.internetsociety.org/en/shutdowns/internet-suspended-in-iraq-26-may-2025/,
+IQ,2025,6th preparatory (round 1),2025-06-14,2025-07-05,,done,https://pulse.internetsociety.org/en/shutdowns/internet-suspended-in-iraq-3-july-2025/,
+IQ,2025,6th preparatory (round 2),2025-08-26,2025-09-13,,done,https://pulse.internetsociety.org/en/shutdowns/internet-suspended-in-iraq-28-august-2025/,
+IQ,2026,3rd intermediate (round 1),2026-05-20,,2026-04-11,start_only,https://en.964media.com/47757/,end date not found
+IQ,2026,6th preparatory (round 1),2026-06-13,2026-07-14,,done,https://pulse.internetsociety.org/en/shutdowns/exams-shutdown-iraq-26-august-2026/,
+IQ,2026,middle school (round 2),2026-08-26,2026-09-12,,done,https://pulse.internetsociety.org/en/shutdowns/exams-shutdown-iraq-26-august-2026/,
+MR,2022,BAC + BEPC,,,,not_found,,
+MR,2023,BAC,2023-06-14,2023-06-22,,done,https://www.accessnow.org/campaign/no-exam-shutdown-2023/,
+MR,2024,BAC,2024-08-12,,,start_only,https://pulse.internetsociety.org/en/shutdowns/internet-suspended-in-mauritania-13-august-2024/,"""this week""; end not found"
+MR,2025,BEPC,2025-07-03,2025-07-05,,done,https://afrique.le360.ma/societe/mauritanie-les-examens-de-fin-dannee-en-plein-hivernage-pluie-de-critiques-sur-le-calendrier_7QJSY4RIWFDBFIAOEEAXQGMCGI/,
+MR,2025,BAC,2025-07-07,,,start_only,https://afrique.le360.ma/societe/mauritanie-les-examens-de-fin-dannee-en-plein-hivernage-pluie-de-critiques-sur-le-calendrier_7QJSY4RIWFDBFIAOEEAXQGMCGI/,"""two days after"" BEPC; end not found"
+MR,2026,BAC + BEPC,,,,not_found,,
+SD,2022,Sudan secondary certificate,2022-06-10,2022-06-22,,done,https://pulse.internetsociety.org/blog/why-school-exams-are-disrupting-everyones-internet-access,
+SD,2023,Sudan secondary certificate,,,,none_held,https://gna.org.gh/2024/12/sudans-certificate-exams-kick-off-amid-protracted-conflict/,2023 exams postponed by war
+SD,2024,secondary certificate (postponed 2023 cohort),2024-12-28,,2024-10-11,start_only,https://gna.org.gh/2024/12/sudans-certificate-exams-kick-off-amid-protracted-conflict/,end date not found
+SD,2025,secondary certificate (postponed 2024 cohort),2025-06-30,2025-07-10,,done,https://fr.allafrica.com/stories/202506300487.html,start = article date
+SD,2026,Sudan secondary certificate,2026-04-13,2026-04-23,2026-02-01,done,https://allafrica.com/stories/202602020871.html,
+SY,2022,secondary + basic (round 1),2022-05-29,2022-06-21,,done,https://pulse.internetsociety.org/blog/exam-season-2022-syria,"brevet 29 May-15 Jun, bac 30 May-21 Jun"
+SY,2022,secondary (round 2),2022-08-01,2022-08-11,,done,https://pulse.internetsociety.org/blog/exam-season-2022-syria,
+SY,2023,secondary + basic (round 1),2023-06-07,,,start_only,https://www.enabbaladi.net/archives/650923,"secondary began 7 June, basic 8 June; end date not found"
+SY,2023,vocational secondary (round 2),2023-08-10,2023-08-23,2023-07-03,done,https://www.enabbaladi.net/archives/648976,
+SY,2024,secondary (round 1),2024-05-26,2024-06-13,2024-05-25,done,https://pulse.internetsociety.org/shutdowns/internet-shutdown-for-syrian-exams-27-may-2024,window from Syrian Telecom schedule issued at Ministry of Education request
+SY,2024,secondary (round 2),2024-07-25,2024-08-08,,done,https://pulse.internetsociety.org/en/shutdowns/internet-suspended-in-syria-29-july-2024/,window from Syrian Telecom schedule
+SY,2025,basic + vocational,2025-06-21,2025-07-10,2025-04-11,done,https://sana.sy/en/syria/360309/,ministry exam program issued 11 April 2025
+SY,2025,general secondary,2025-07-12,,2025-04-11,start_only,https://sana.sy/en/syria/363994/,end date not found (one Arabic SANA item gives 17 July start)
+SY,2026,basic + secondary,2026-06-04,,,start_only,https://sana.sy/en/education/2321127/,"basic 4 June, secondary 6 June per rozana.fm; end date not found"

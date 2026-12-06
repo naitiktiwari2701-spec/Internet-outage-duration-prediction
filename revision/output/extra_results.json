@@ -1,0 +1,173 @@
+{
+ "ablation": {
+  "Final model": {
+   "logloss": 1.452,
+   "brier": 0.66,
+   "bal_acc": 0.332,
+   "macro_f1": 0.293,
+   "logloss_sd": 0.42
+  },
+  "Without exam calendar": {
+   "logloss": 1.613,
+   "brier": 0.748,
+   "bal_acc": 0.318,
+   "macro_f1": 0.282,
+   "logloss_sd": 0.199
+  },
+  "Without disaster alerts": {
+   "logloss": 1.493,
+   "brier": 0.674,
+   "bal_acc": 0.297,
+   "macro_f1": 0.256,
+   "logloss_sd": 0.433
+  },
+  "Without earthquakes": {
+   "logloss": 1.445,
+   "brier": 0.661,
+   "bal_acc": 0.322,
+   "macro_f1": 0.283,
+   "logloss_sd": 0.416
+  },
+  "Without timing and scope (evidence only)": {
+   "logloss": 1.568,
+   "brier": 0.7,
+   "bal_acc": 0.276,
+   "macro_f1": 0.24,
+   "logloss_sd": 0.446
+  }
+ },
+ "cv_recall": {
+  "Metadata": {
+   "CABLE_CUT": 0.157,
+   "GOVERNMENT_DIRECTED": 0.35,
+   "MILITARY_ACTION": 0.0,
+   "OTHER_UNKNOWN": 0.443,
+   "POWER_OUTAGE": 0.544,
+   "TECHNICAL": 0.237,
+   "WEATHER_NATURAL": 0.14
+  },
+  "Final": {
+   "CABLE_CUT": 0.263,
+   "GOVERNMENT_DIRECTED": 0.435,
+   "MILITARY_ACTION": 0.0,
+   "OTHER_UNKNOWN": 0.325,
+   "POWER_OUTAGE": 0.524,
+   "TECHNICAL": 0.257,
+   "WEATHER_NATURAL": 0.549
+  }
+ },
+ "accuracy_coverage": [
+  {
+   "target_coverage": 1.0,
+   "coverage": 1.0,
+   "accuracy": 0.366
+  },
+  {
+   "target_coverage": 0.8,
+   "coverage": 0.747,
+   "accuracy": 0.402
+  },
+  {
+   "target_coverage": 0.6,
+   "coverage": 0.499,
+   "accuracy": 0.449
+  },
+  {
+   "target_coverage": 0.4,
+   "coverage": 0.235,
+   "accuracy": 0.546
+  },
+  {
+   "target_coverage": 0.2,
+   "coverage": 0.051,
+   "accuracy": 0.846
+  }
+ ],
+ "evidence_by_cause": [
+  {
+   "y": "CABLE_CUT",
+   "n": 107,
+   "exam_window": 0.0,
+   "gd_or": 0.075,
+   "gd_tcfl": 0.103,
+   "eq72_m6": 0.0
+  },
+  {
+   "y": "GOVERNMENT_DIRECTED",
+   "n": 424,
+   "exam_window": 0.557,
+   "gd_or": 0.017,
+   "gd_tcfl": 0.017,
+   "eq72_m6": 0.0
+  },
+  {
+   "y": "MILITARY_ACTION",
+   "n": 25,
+   "exam_window": 0.0,
+   "gd_or": 0.08,
+   "gd_tcfl": 0.0,
+   "eq72_m6": 0.0
+  },
+  {
+   "y": "OTHER_UNKNOWN",
+   "n": 85,
+   "exam_window": 0.0,
+   "gd_or": 0.129,
+   "gd_tcfl": 0.271,
+   "eq72_m6": 0.0
+  },
+  {
+   "y": "POWER_OUTAGE",
+   "n": 107,
+   "exam_window": 0.0,
+   "gd_or": 0.178,
+   "gd_tcfl": 0.112,
+   "eq72_m6": 0.0
+  },
+  {
+   "y": "TECHNICAL",
+   "n": 71,
+   "exam_window": 0.028,
+   "gd_or": 0.042,
+   "gd_tcfl": 0.239,
+   "eq72_m6": 0.014
+  },
+  {
+   "y": "WEATHER_NATURAL",
+   "n": 43,
+   "exam_window": 0.0,
+   "gd_or": 0.558,
+   "gd_tcfl": 0.558,
+   "eq72_m6": 0.093
+  }
+ ],
+ "gov_in_exam": 236,
+ "nongov_in_exam": 2,
+ "median_hours": {
+  "CABLE_CUT": 8.0,
+  "GOVERNMENT_DIRECTED": 7.75,
+  "MILITARY_ACTION": 18.75,
+  "OTHER_UNKNOWN": 3.25,
+  "POWER_OUTAGE": 8.26,
+  "TECHNICAL": 4.25,
+  "WEATHER_NATURAL": 90.5
+ },
+ "gov_median_in_exam": 3.0,
+ "gov_median_out_exam": 18.75,
+ "n_records": 862,
+ "n_countries": 138,
+ "n_episodes": 487,
+ "class_counts": {
+  "GOVERNMENT_DIRECTED": 424,
+  "CABLE_CUT": 107,
+  "POWER_OUTAGE": 107,
+  "OTHER_UNKNOWN": 85,
+  "TECHNICAL": 71,
+  "WEATHER_NATURAL": 43,
+  "MILITARY_ACTION": 25
+ },
+ "date_range": [
+  "2022-01-05T01:00:00Z",
+  "2026-08-31T03:30:00Z"
+ ]
+}

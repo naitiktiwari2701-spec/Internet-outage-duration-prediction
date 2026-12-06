@@ -1,0 +1,8 @@
+model,logMAE,within2x,brier_2h,brier_6h,brier_12h,brier_24h,logMAE_sd
+Pooled (no information),1.358,0.334,0.195,0.265,0.216,0.166,0.124
+Mixture: metadata-only causes,1.341,0.311,0.19,0.26,0.212,0.161,0.122
+Mixture: metadata + outside evidence,1.392,0.267,0.197,0.273,0.223,0.169,0.137
+Mixture: outside evidence + exam-aware gov durations,1.247,0.376,0.201,0.22,0.193,0.152,0.22
+Direct OLS: metadata + outside evidence (no cause step),1.387,0.345,0.196,0.265,0.23,0.174,0.115
+Oracle: true cause known (not usable at detection),1.35,0.308,0.203,0.281,0.216,0.155,0.188
+"Original paper model (OLS, true cause)",1.326,0.292,0.195,0.267,0.211,0.145,0.16
